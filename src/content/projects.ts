@@ -15,24 +15,24 @@ export const featuredProjects: FeaturedProject[] = [
     published: true,
   },
   {
+    id: 'pos-payment-kit',
+    name: 'pos_payment_kit',
+    description:
+      'Plugin Flutter com lado nativo em Java que dá ao app uma única API de pagamento para terminais POS Android. Cada gateway é um adapter nativo (dois simulados: um SDK bloqueante e um por callbacks), com regras comuns de concorrência, timeout e erros, e mensagens do terminal ao vivo por EventChannel. O app de exemplo mostra a arquitetura em camadas (presentation, domain e data) com flutter_modular e MobX, em português e inglês, com testes em todas as camadas.',
+    stack: ['Flutter', 'Dart', 'Java', 'Platform Channels', 'flutter_modular', 'MobX'],
+    repo: 'https://github.com/nrbedin/pos_payment_kit',
+    status: 'estável',
+    published: true,
+  },
+  {
     id: 'pix-brcode',
     name: 'pix_brcode',
     description:
-      'Pacote Dart que gera e interpreta o payload "copia e cola" do PIX (padrão EMV/BR Code), com cálculo e validação do CRC16.',
-    stack: ['Dart', 'Flutter', 'PIX', 'EMV'],
+      'Pacote Dart puro, sem dependências, que gera, interpreta e valida o BR Code do Pix (padrão EMV QRCPS): payload estático e dinâmico, CRC16, validação de campos e de chaves Pix. Inclui um CLI e um app Flutter de exemplo, em camadas com flutter_modular e MobX, que gera, compartilha e lê QR Codes Pix.',
+    stack: ['Dart', 'Flutter', 'Pix', 'EMV', 'flutter_modular', 'MobX'],
     repo: 'https://github.com/nrbedin/pix_brcode',
     status: 'em evolução',
-    published: false,
-  },
-  {
-    id: 'pos-checkout-kit',
-    name: 'pos-checkout-kit',
-    description:
-      'Kit de checkout multi-gateway em Flutter: contrato PaymentGateway, adaptadores simulados e plugin Android em Java com MethodChannel e EventChannel.',
-    stack: ['Flutter', 'Dart', 'Java', 'Platform Channels', 'SQLite'],
-    repo: 'https://github.com/nrbedin/pos-checkout-kit',
-    status: 'em evolução',
-    published: false,
+    published: true,
   },
   {
     id: 'iot-sensor-dashboard',
