@@ -43,11 +43,19 @@
   border-top: 3px solid var(--color-accent);
 }
 
+/* Nome e selo dividem a linha; se o nome for longo, o selo desce. */
 .cardHeader {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
+  gap: 6px 12px;
+  margin-bottom: 8px;
+}
+
+.cardHeader .name {
+  min-width: 0;
+  margin: 0;
 }
 
 .name {
@@ -56,6 +64,7 @@
   font-weight: 500;
   color: var(--color-heading);
   margin: 0 0 8px;
+  overflow-wrap: anywhere;
 }
 
 .name a {
