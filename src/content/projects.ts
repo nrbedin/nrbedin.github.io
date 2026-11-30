@@ -35,6 +35,16 @@ export const featuredProjects: FeaturedProject[] = [
     published: true,
   },
   {
+    id: 'nrbedin-github-io',
+    name: 'nrbedin.github.io',
+    description:
+      'Este portfólio: página única em React 19 e TypeScript (strict), com HTML pré-renderizado no build, tema claro e escuro, diagramas em SVG acessíveis e SEO com Open Graph e JSON-LD. ESLint com regras de acessibilidade, Prettier, testes com Vitest e Testing Library, e CI que verifica e publica no GitHub Pages a cada push.',
+    stack: ['React', 'TypeScript', 'Vite', 'CSS Modules', 'Vitest', 'GitHub Actions'],
+    repo: 'https://github.com/nrbedin/nrbedin.github.io',
+    status: 'estável',
+    published: true,
+  },
+  {
     id: 'iot-sensor-dashboard',
     name: 'iot-sensor-dashboard',
     description:
