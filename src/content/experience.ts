@@ -78,6 +78,7 @@ export const experience: ExperienceGroup[] = [
           {
             title: 'Automação, documentação e IA aplicada',
             items: [
+              'Desenvolvimento assistido por IA (Claude Code) com a arquitetura e as decisões sob minha responsabilidade: estruturei a referência de arquitetura e regras de negócio de um app de autoatendimento em produção e a especificação do redesign de todas as telas, que servem de contexto e contrato para a IA. O redesign mexeu só na camada de apresentação, coberto por testes de layout em vários formatos de tela, de POS a totens.',
               'Pipeline em Node.js que sincroniza diariamente a base de conhecimento entre Google Drive e GitHub, convertendo Docs, DOCX, PDF e PPTX em Markdown versionado, com trilha de auditoria e changelog automático.',
               'Esteira de qualidade em pull requests com GitHub Actions: lint de Markdown, validação de links e revisão de conteúdo por IA (Claude).',
               'Servidor MCP (Model Context Protocol) próprio com índice de busca, consumido por agentes de IA de suporte ao cliente.',

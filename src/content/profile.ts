@@ -7,6 +7,7 @@ export const profile = {
   about: [
     'Atuo com Flutter e Dart para Android e iOS, código nativo Android em Java e automações em Node.js, do levantamento de requisitos e da arquitetura até a publicação e a manutenção dos apps na Google Play e na App Store, e a sustentação em produção.',
     'Projetei a camada de abstração que permite a um mesmo app operar com seis hardwares de pagamento, conduzi a homologação de um aplicativo no marketplace Clover da América Latina e desenvolvo comunicação de baixo nível com hardware (UART, JNI/C, Bluetooth e MQTT).',
+    'Uso IA no desenvolvimento como ferramenta, não como autora: a arquitetura e as decisões são minhas, escritas em referências de arquitetura e regras de negócio que servem de contexto e contrato para a IA, e o que entra no código passa pelos testes.',
     'Os 9 anos anteriores em qualidade de software se refletem em entregas testáveis, bem documentadas e pensadas para falhar com segurança. Graduada em Ciência da Computação e pós-graduada em Arquitetura de Software.',
   ],
   specialties: [
