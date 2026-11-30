@@ -74,6 +74,7 @@ export const skills: SkillGroup[] = [
       'Vite',
       'Prisma',
       'APIs REST',
+      'Swagger/OpenAPI',
       'PostgreSQL',
       'MariaDB',
       'SQLite',
@@ -101,7 +102,8 @@ export const skills: SkillGroup[] = [
     group: 'IA aplicada e automação',
     items: [
       'MCP (Model Context Protocol)',
-      'Claude',
+      'Claude e Claude Code',
+      'Desenvolvimento assistido por IA',
       'Engenharia de prompts',
       'Google Drive API',
       'Docusaurus',
