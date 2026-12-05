@@ -35,6 +35,16 @@ export const featuredProjects: FeaturedProject[] = [
     published: true,
   },
   {
+    id: 'iot-sensor-dashboard',
+    name: 'iot-sensor-dashboard',
+    description:
+      'Monitoramento IoT em tempo real: sensores simulados de temperatura, umidade e porta publicam via MQTT, uma API Fastify em camadas grava no PostgreSQL com Prisma, abre e fecha alertas por limite configurável e envia tudo por WebSocket a um dashboard React com gráficos e tema claro e escuro. Swagger/OpenAPI, logs estruturados e health checks; sobe com um comando (npm run dev:all ou docker compose), testado no CI.',
+    stack: ['Node.js', 'TypeScript', 'Fastify', 'MQTT', 'PostgreSQL', 'Prisma', 'React', 'Docker'],
+    repo: 'https://github.com/nrbedin/iot-sensor-dashboard',
+    status: 'em evolução',
+    published: true,
+  },
+  {
     id: 'nrbedin-github-io',
     name: 'nrbedin.github.io',
     description:
@@ -43,16 +53,6 @@ export const featuredProjects: FeaturedProject[] = [
     repo: 'https://github.com/nrbedin/nrbedin.github.io',
     status: 'estável',
     published: true,
-  },
-  {
-    id: 'iot-sensor-dashboard',
-    name: 'iot-sensor-dashboard',
-    description:
-      'Painel de sensores IoT: worker que publica leituras via MQTT, API Fastify com PostgreSQL e WebSocket, e dashboard em React.',
-    stack: ['Node.js', 'TypeScript', 'Fastify', 'MQTT', 'PostgreSQL', 'React', 'Docker'],
-    repo: 'https://github.com/nrbedin/iot-sensor-dashboard',
-    status: 'em evolução',
-    published: false,
   },
 ]
 
